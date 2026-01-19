@@ -23,9 +23,9 @@ const MathRenderer: React.FC<MathRendererProps> = ({ content }) => {
   const paragraphs = content.split('\n').filter(p => p.trim() !== '');
 
   return (
-    <div ref={containerRef} className="math-content space-y-4 leading-relaxed animate-pop">
+    <div ref={containerRef} className="math-content space-y-1.5 leading-snug animate-pop">
       {paragraphs.map((para, idx) => (
-        <p key={idx} className="text-black font-bold">
+        <p key={idx} className="text-black font-bold text-[0.82rem] sm:text-[0.9rem]">
           {para}
         </p>
       ))}
