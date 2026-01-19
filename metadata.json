@@ -1,0 +1,7 @@
+{
+  "name": "SA.QC.ANSWER",
+  "description": "An expert AI Physics and Math tutor supporting English and Bengali with real-time soft voice interaction.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
