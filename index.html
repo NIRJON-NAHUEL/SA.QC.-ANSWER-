@@ -13,7 +13,7 @@
   <style>
     body {
       font-family: 'Hind Siliguri', 'Fredoka', sans-serif;
-      background: #111;
+      background: #020617;
       height: 100dvh;
       margin: 0;
       overflow: hidden;
@@ -25,11 +25,24 @@
       left: 0;
       width: 100%;
       height: 100%;
-      background-image: url('https://images.unsplash.com/photo-1518133910546-b6c2fb7d79e3?q=80&w=2000&auto=format&fit=crop');
+      /* একটি আকর্ষণীয় স্পেস এবং গ্লোবাল সায়েন্স ব্যাকগ্রাউন্ড যা সবার জন্য শিক্ষামূলক */
+      background-image: url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2000&auto=format&fit=crop');
       background-size: cover;
       background-position: center;
-      filter: brightness(0.35) contrast(1.1) saturate(0.8);
+      filter: brightness(0.28) contrast(1.1) saturate(1.2);
       z-index: -1;
+    }
+    /* হালকা গ্রিড প্যাটার্ন যোগ করা হয়েছে যা সায়েন্স নোটবুকের মতো লাগে */
+    .bg-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.05) 1px, transparent 0);
+      background-size: 24px 24px;
+      z-index: -1;
+      pointer-events: none;
     }
     .glass {
       background: rgba(255, 255, 255, 0.98);
@@ -47,7 +60,7 @@
       color: #000 !important;
       font-weight: 600;
       margin-bottom: 0.3rem;
-      font-size: 0.88rem; /* Further reduced for extra compact mobile view */
+      font-size: 0.88rem;
       line-height: 1.4;
     }
     
@@ -98,6 +111,7 @@
 </head>
 <body>
   <div class="chalkboard-bg"></div>
+  <div class="bg-overlay"></div>
   <div id="root"></div>
 </body>
 </html>
